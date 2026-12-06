@@ -21,7 +21,7 @@ The objective is to understand how weak passwords and inadequate authentication 
 |---|---|
 | Operating System | Kali Linux |
 | Virtualisation | Oracle VirtualBox |
-| Password Auditing Tool | THC Hydra |
+| Password Auditing Tool | THC Hydra v9.7 |
 | Scripting Environment | Python 3.13.12 |
 | Target | Local, deliberately vulnerable test application |
 
