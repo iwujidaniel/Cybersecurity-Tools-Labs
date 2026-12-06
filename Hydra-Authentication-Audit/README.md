@@ -1,59 +1,61 @@
 # Hydra Authentication Security Assessment
 
-## 1. Project Overview
+**Status:** Completed
 
-This project explores the use of THC Hydra for controlled authentication security testing in an isolated cybersecurity laboratory.
+## Project Overview
+A hands-on authentication security assessment using THC Hydra 9.7 against a locally hosted Flask training application.
 
-The objective is to understand how weak passwords and inadequate authentication protections can expose network services to password-guessing attacks.
+The project demonstrates how password-auditing tools can identify weak or known credentials in a controlled environment and highlights the importance of authentication security controls.
 
-## 2. Objectives
+## Lab Environment
+- Operating System: Kali Linux
+- Tool: THC Hydra 9.7
+- Application: Python Flask 3.1.3
+- Python: 3.13.12
+- Target: `127.0.0.1:5000`
+- Endpoint: `/login`
 
-- Understand the purpose and capabilities of THC Hydra.
-- Prepare an isolated authentication testing environment.
-- Conduct controlled password-auditing exercises.
-- Interpret authentication testing results.
-- Identify security weaknesses.
-- Recommend appropriate defensive measures.
+## Objectives
+- Verify Hydra installation and supported modules.
+- Build a controlled local authentication-testing environment.
+- Perform a limited password-auditing exercise.
+- Analyse the results.
+- Document security recommendations.
 
-## 3. Lab Environment
+## Methodology
+1. Verified Hydra installation and version.
+2. Created a local Flask authentication application.
+3. Tested successful and unsuccessful login requests.
+4. Prepared a small test wordlist.
+5. Performed a controlled Hydra assessment against localhost.
+6. Analysed the results and documented recommendations.
 
-| Component | Description |
-|---|---|
-| Operating System | Kali Linux |
-| Virtualisation | Oracle VirtualBox |
-| Password Auditing Tool | THC Hydra v9.7 |
-| Scripting Environment | Python 3.13.12 |
-| Target | Local, deliberately vulnerable test application |
+## Key Findings
+- Hydra successfully communicated with the local login endpoint.
+- Three candidate passwords were tested.
+- One valid dummy credential pair was identified.
+- The exercise demonstrated the risk of repeated login attempts without adequate protections.
 
-## 4. Methodology
+## Security Recommendations
+- Enforce strong and unique passwords.
+- Implement login rate limiting.
+- Consider progressive delays and account lockout protections.
+- Enable multi-factor authentication.
+- Monitor repeated failed login attempts.
+- Use secure password hashing.
 
-1. Verify Hydra installation.
-2. Prepare the isolated test environment.
-3. Configure a dummy authentication service.
-4. Conduct controlled authentication tests.
-5. Analyse results and document findings.
-6. Provide security recommendations.
+## Project Documentation
+- [Lab Setup](LAB-SETUP.md)
+- [Methodology](METHODOLOGY.md)
+- [Assessment Results](ASSESSMENT-RESULTS.md)
 
-## 5. Security Considerations
+## Evidence
+See the [Screenshots](Screenshots/) folder for the assessment evidence.
 
-Testing will be restricted to the local laboratory environment. No public-facing systems or third-party accounts will be targeted.
+## Ethical Considerations
+All testing was conducted against a deliberately configured local training application at `127.0.0.1`. No public or third-party systems were targeted.
 
-## 6. Findings
-
-*To be completed after practical testing.*
-
-## 7. Recommendations
-
-*To be completed after the assessment.*
-
-## 8. Evidence
-
-*Screenshots and supporting evidence will be added as the project progresses.*
-
-## 9. Conclusion
-
-*To be completed after the practical assessment.*
-
----
+## Conclusion
+This project provided practical experience with Hydra's HTTP POST form module and demonstrated the importance of implementing effective authentication security controls.
 
 **Author:** Iwuji Daniel M.
