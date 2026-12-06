@@ -45,12 +45,14 @@ The project demonstrates how password-auditing tools can identify weak or known 
 - Use secure password hashing.
 
 ## Project Documentation
-- [Lab Setup](LAB-SETUP.md)
-- [Methodology](METHODOLOGY.md)
-- [Assessment Results](ASSESSMENT-RESULTS.md)
+
+- [Lab Setup](./Hydra-Authentication-Audit/LAB-SETUP.md)
+- [Methodology](./Hydra-Authentication-Audit/METHODOLOGY.md)
+- [Assessment Results](./Hydra-Authentication-Audit/ASSESSMENT-RESULTS.md)
 
 ## Evidence
-See the [Screenshots](Screenshots/) folder for the assessment evidence.
+
+View the [Screenshots folder](./Hydra-Authentication-Audit/Screenshots/).
 
 ## Ethical Considerations
 All testing was conducted against a deliberately configured local training application at `127.0.0.1`. No public or third-party systems were targeted.
